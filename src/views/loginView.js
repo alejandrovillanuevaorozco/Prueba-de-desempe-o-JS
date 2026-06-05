@@ -30,7 +30,7 @@ export default function loginView() {
             <input
               type="password"
               name="password"
-              placeholder="••••••••"
+              placeholder="••••••"
               class="border border-slate-300 w-full p-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
               required
             >
