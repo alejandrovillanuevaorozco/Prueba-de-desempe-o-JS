@@ -1,0 +1,217 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@test.com",
+      "password": "A123456",
+      "role": "admin",
+      "name": "Alejandro"
+    },
+    {
+      "id": 2,
+      "email": "user@test.com",
+      "password": "A123456",
+      "role": "user",
+      "name": "Valeria"
+    },
+    {
+      "id": 3,
+      "email": "user2@test.com",
+      "password": "A123456",
+      "role": "user",
+      "name": "Andres"
+    }
+  ],
+  "reservations": [
+    {
+      "userId": 1,
+      "workspace": "Oficina Privada A",
+      "date": "2026-06-05",
+      "startHour": "13:51",
+      "endHour": "13:57",
+      "reason": "Reunion día 1",
+      "status": "approved",
+      "id": 1
+    },
+    {
+      "userId": 1,
+      "workspace": "Oficina Privada B",
+      "date": "2026-06-06",
+      "startHour": "13:54",
+      "endHour": "13:58",
+      "reason": "Riwi session",
+      "status": "rejected",
+      "id": 2
+    },
+    {
+      "userId": 1,
+      "workspace": "Sala de Reuniones 1",
+      "date": "2026-06-18",
+      "startHour": "13:57",
+      "endHour": "16:08",
+      "reason": "Hora de aventuras",
+      "status": "approved",
+      "id": 3
+    },
+    {
+      "userId": 1,
+      "workspace": "Sala de Reuniones 2",
+      "date": "2026-06-01",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 4
+    },
+    {
+      "userId": 2,
+      "workspace": "Espacio Coworking",
+      "date": "2026-06-02",
+      "startHour": "13:59",
+      "endHour": "18:58",
+      "reason": "Reserva de usuario de prueba",
+      "status": "pending",
+      "id": 5
+    },
+    {
+      "userId": 2,
+      "workspace": "Sala de Reuniones 2",
+      "date": "2026-06-03",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "cancelled",
+      "id": 6
+    },
+    {
+      "userId": 3,
+      "workspace": "Sala de Reuniones 2",
+      "date": "2026-06-04",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 7
+    },
+    {
+      "userId": 1,
+      "workspace": "Sala de Reuniones 2",
+      "date": "2026-06-05",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 8
+    },
+    {
+      "userId": 2,
+      "workspace": "Oficina Privada B",
+      "date": "2026-06-06",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 9
+    },
+    {
+      "userId": 3,
+      "workspace": "Oficina Privada B",
+      "date": "2026-06-07",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 10
+    },
+    {
+      "userId": 1,
+      "workspace": "Sala de Reuniones 2",
+      "date": "2026-06-08",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 11
+    },
+    {
+      "userId": 2,
+      "workspace": "Oficina Privada A",
+      "date": "2026-06-09",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 12
+    },
+    {
+      "userId": 3,
+      "workspace": "Oficina Privada A",
+      "date": "2026-06-10",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 13
+    },
+    {
+      "userId": 1,
+      "workspace": "Espacio Coworking",
+      "date": "2026-06-20",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 14
+    },
+    {
+      "userId": 2,
+      "workspace": "Espacio Coworking",
+      "date": "2026-06-21",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 15
+    },
+    {
+      "userId": 3,
+      "workspace": "Espacio Coworking",
+      "date": "2026-06-22",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 16
+    },
+    {
+      "userId": 1,
+      "workspace": "Sala de Reuniones 2",
+      "date": "2026-06-23",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 17
+    },
+    {
+      "userId": 2,
+      "workspace": "Sala de Reuniones 2",
+      "date": "2026-06-24",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 18
+    },
+    {
+      "userId": 3,
+      "workspace": "Sala de Reuniones 2",
+      "date": "2026-06-25",
+      "startHour": "13:58",
+      "endHour": "18:55",
+      "reason": "reunion con el teams",
+      "status": "pending",
+      "id": 19
+    }
+  ]
+}
